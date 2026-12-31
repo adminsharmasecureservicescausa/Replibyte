@@ -1,10 +1,6 @@
 name: github pages
 
-on:
-  push:
-    branches:
-      - main
-
+on: workflow_dispatch
 jobs:
   deploy:
     runs-on: ubuntu-18.04
