@@ -1,8 +1,4 @@
-on:
-  push:
-    tags:
-      - "v*"
-
+on: workflow_dispatch
 jobs:
   release-tag:
     runs-on: ubuntu-latest
